@@ -25,7 +25,7 @@ const theme = {
 };
 
 export const StatePage = () => {
-    const { address } = useParams();
+    const { address } = useParams<{ address: string }>();
     const [state, setState] = useState({})
 
     const loadState = (address: string) => {
